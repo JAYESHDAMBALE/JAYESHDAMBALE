@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hey, I'm <strong>Jayesh Dambale</strong></h1>
+<h1 align="center">👋 Hey, I'm <strong>J D</strong></h1>
 <h3 align="center">Software Engineer | Full Stack Java Developer | Backend & System Design Enthusiast</h3>
 
 ---
